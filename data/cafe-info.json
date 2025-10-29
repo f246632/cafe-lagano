@@ -1,0 +1,43 @@
+{
+  "name": "Café Lagano",
+  "type": "Café & Bar",
+  "address": {
+    "street": "Steglitzer Damm 106",
+    "city": "Berlin",
+    "postalCode": "12169",
+    "district": "Steglitz-Zehlendorf",
+    "country": "Deutschland"
+  },
+  "contact": {
+    "phone": "0157 74882186",
+    "email": "",
+    "website": ""
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/_cafebar_lagano_/",
+    "facebook": "https://www.facebook.com/LaganoBerlin/",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Lagano&query_place_id=ChIJiSWHY7BaqEcRaiMO93cTr_E"
+  },
+  "hours": {
+    "note": "Bitte kontaktieren Sie uns für aktuelle Öffnungszeiten"
+  },
+  "features": [
+    "Guter Kaffee",
+    "Sportübertragungen",
+    "Allein speisen",
+    "Geeignet zum Arbeiten am Laptop",
+    "Gemütliche Atmosphäre",
+    "Cocktails & Drinks",
+    "Snacks & Speisen"
+  ],
+  "description": {
+    "de": "Café Bar Lagano - Ihr gemütlicher Treffpunkt in Berlin-Steglitz. Genießen Sie unseren exzellenten Kaffee, leckere Cocktails und eine entspannte Atmosphäre. Ob Sie alleine arbeiten möchten, mit Freunden Sport schauen oder einfach nur entspannen - bei uns sind Sie herzlich willkommen!",
+    "en": "Café Bar Lagano - Your cozy meeting place in Berlin-Steglitz. Enjoy our excellent coffee, delicious cocktails and a relaxed atmosphere. Whether you want to work alone, watch sports with friends or just relax - you are very welcome!"
+  },
+  "specialties": [
+    "Premium Kaffee",
+    "Cocktails & Drinks",
+    "Frische Snacks",
+    "Gemütliche Bar-Atmosphäre"
+  ]
+}

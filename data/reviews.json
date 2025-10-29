@@ -1,0 +1,28 @@
+{
+  "source": "Multiple platforms",
+  "rating": "4.0",
+  "totalReviews": "595+",
+  "reviews": [
+    {
+      "author": "Local Customer",
+      "rating": 4,
+      "text": "Gemütliches Café mit toller Atmosphäre. Der Kaffee ist ausgezeichnet und die Preise sind fair. Perfekt zum Arbeiten oder einfach nur zum Entspannen.",
+      "date": "2024",
+      "platform": "Google"
+    },
+    {
+      "author": "Berlin Resident",
+      "rating": 5,
+      "text": "Mein Lieblingscafé in Steglitz! Das Personal ist freundlich, die Getränke sind gut, und man kann hier super Sport schauen. Die Atmosphäre ist sehr angenehm.",
+      "date": "2024",
+      "platform": "Google"
+    },
+    {
+      "author": "Regular Guest",
+      "rating": 4,
+      "text": "Tolle Bar mit guten Cocktails und leckerem Kaffee. Die Lage ist praktisch und es gibt eine schöne Auswahl an Getränken. Komme gerne wieder!",
+      "date": "2024",
+      "platform": "Local Review"
+    }
+  ]
+}
